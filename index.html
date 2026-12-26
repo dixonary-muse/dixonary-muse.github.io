@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-Hant" class="fs-m">
+<head>
+<meta charset="utf-8" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="description" content="Dixonary 香港小工具：七個免費中英雙語小工具，一條 link 齊晒——交通、行山、山峰辨認、Photo to Route、3D 相片、SLS Camera、網站安全掃描。Dixonary Hong Kong Mini Apps: seven free bilingual mini apps behind one link." />
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<meta name="theme-color" content="#0b1e3a" />
+<title>Dixonary 香港小工具 · Hong Kong Mini Apps</title>
+<link rel="preload" href="assets/style.css?v=20261226a" as="style" />
+<link rel="stylesheet" href="assets/style.css?v=20261226a" />
+<link rel="preload" href="assets/app.js?v=20261226a" as="script" />
+<script src="assets/app.js?v=20261226a" defer></script>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="head-text">
+      <h1 id="title">Dixonary 香港小工具</h1>
+      <p class="sub" id="subtitle">七個免費小工具，一條 link 齊晒。全部中英雙語，撳入去就用得。</p>
+    </div>
+    <div class="controls">
+      <div class="seg" role="group" id="langSeg" aria-label="語言 / Language">
+        <button type="button" data-lang="zh" aria-pressed="true">中文</button>
+        <button type="button" data-lang="en" aria-pressed="false">English</button>
+      </div>
+      <div class="seg" role="group" id="fontSeg" aria-label="字體大小">
+        <button type="button" data-fs="s" aria-pressed="false">小</button>
+        <button type="button" data-fs="m" aria-pressed="true">中</button>
+        <button type="button" data-fs="l" aria-pressed="false">大</button>
+      </div>
+    </div>
+  </header>
+  <main class="grid" id="grid"></main>
+  <footer id="footer">相片同相機功能喺你部裝置入面處理，唔會上載。建議加到主畫面，當 app 咁用。</footer>
+</div>
+</body>
+</html>
