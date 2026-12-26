@@ -27,16 +27,28 @@ Seven free Hong Kong mini apps behind one link. All bilingual, no installation n
 
 - **中英文介面**切換，記喺呢部裝置；**字體大小**小／中／大
 - 每張卡撳入去就係嗰個 app，唔使再逐條 link 搵
+- 可以**加到主畫面**當 app 咁用，一個 icon 開齊七個小工具；入口頁本身離線都開得到
 - 相片同相機功能喺你部裝置入面處理，唔會上載
 
 - **Chinese/English UI** toggle, remembered on this device; **font size** small/medium/large
 - Each card opens that app directly — no more hunting through seven separate links
+- **Add to Home Screen** to use it like an app — one icon for all seven mini apps; the hub itself also opens offline
 - Photo and camera features run on your device; nothing is uploaded
+
+## 加到主畫面 · Add to Home Screen
+
+iPhone（Safari）：開 https://dixonary-muse.github.io/ → 撳分享掣 → 「加入主畫面」→ 「加入」。主畫面會多一個「香港小工具」icon，撳入去就係入口頁，全螢幕好似 app 咁。
+
+Android（Chrome）：開同一條 link → 撳選單（⋮）→ 「安裝應用程式」或者「加到主畫面」。
+
+On iPhone (Safari): open https://dixonary-muse.github.io/ → tap Share → "Add to Home Screen" → "Add". A "香港小工具" icon appears on your home screen and opens the hub full-screen, like an app.
+
+On Android (Chrome): open the same link → menu (⋮) → "Install app" or "Add to Home screen".
 
 ## 技術 · Tech
 
-檔案結構：`index.html` + `assets/style.css` + `assets/app.js` + `assets/favicon.svg`，瀏覽器會平行載入，經 GitHub Pages 發布，純瀏覽器運行，唔載入任何外部資源。
+檔案結構：`index.html` + `assets/style.css` + `assets/app.js` + `assets/favicon.svg` + PWA 檔案（`manifest.webmanifest`、`sw.js`、`assets/icons/`），瀏覽器會平行載入，經 GitHub Pages 發布，純瀏覽器運行，唔載入任何外部資源。Service worker 只快取入口頁本身，唔會掂七個 app 嘅頁面。
 
-File structure: `index.html` + `assets/style.css` + `assets/app.js` + `assets/favicon.svg`, loaded in parallel by the browser. Hosted on GitHub Pages, running entirely in the browser, loading no external resources.
+File structure: `index.html` + `assets/style.css` + `assets/app.js` + `assets/favicon.svg` + PWA files (`manifest.webmanifest`, `sw.js`, `assets/icons/`), loaded in parallel by the browser. Hosted on GitHub Pages, running entirely in the browser, loading no external resources. The service worker caches only the hub shell and never touches the seven apps' pages.
 
 > Published `assets/app.js` and `assets/style.css` are minified for faster loading; the `source` branch holds the readable code. 發布版 JS/CSS 已 minify，載入更快；`source` branch 有可讀源碼。
