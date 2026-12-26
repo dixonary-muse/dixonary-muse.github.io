@@ -137,3 +137,10 @@ document.getElementById("fontSeg").addEventListener("click", (event) => {
 });
 
 render();
+
+/* PWA (GitHub version): installable + offline hub shell cache. */
+if ("serviceWorker" in navigator && window.isSecureContext) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("sw.js").catch(() => {});
+  });
+}
