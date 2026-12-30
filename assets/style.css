@@ -16,7 +16,7 @@ body {
 .wrap {
   max-width: 55rem;
   margin: 0 auto;
-  padding: 1.75rem 1.125rem 2.5rem;
+  padding: calc(1.75rem + env(safe-area-inset-top, 0px)) 1.125rem 2.5rem;
 }
 
 header {
@@ -42,6 +42,7 @@ h1 {
   line-height: 1.5;
 }
 
+.version { color: rgba(255,255,255,.65); font-size: .72rem; white-space: nowrap; }
 .controls {
   display: flex;
   flex-direction: column;
