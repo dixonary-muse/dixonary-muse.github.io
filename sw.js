@@ -1,17 +1,17 @@
 "use strict";
 /* Service worker: cache the hub shell so the installed PWA opens
    offline. This worker sits at the site root, so its scope covers
-   the seven app subpaths too — the fetch handler therefore only
+   the eight app subpaths too — the fetch handler therefore only
    touches the hub's own shell paths and leaves every app request
    (and each app's own service worker) alone. Cache cleanup likewise
    only removes older hub caches, never the apps' caches. */
-var CACHE = "dixonary-hub-v20270101a";
+var CACHE = "dixonary-hub-v20270101b";
 var SHELL = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
-  "./assets/style.css?v=20270101a",
-  "./assets/app.js?v=20270101a",
+  "./assets/style.css?v=20270101b",
+  "./assets/app.js?v=20270101b",
   "./assets/favicon.svg",
   "./assets/icons/icon-192.png",
   "./assets/icons/icon-512.png",
