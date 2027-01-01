@@ -25,12 +25,12 @@ Seven free Hong Kong mini apps behind one link. All bilingual, no installation n
 
 ## 功能 · Features
 
-- **中英文介面**切換，記喺呢部裝置；**字體大小**小／中／大
+- **中英文介面**同**字體大小**小／中／大會記喺呢部裝置，並同其他 Dixonary GitHub 小工具共用
 - 每張卡撳入去就係嗰個 app，唔使再逐條 link 搵
 - 可以**加到主畫面**當 app 咁用，一個 icon 開齊七個小工具；入口頁本身離線都開得到
 - 相片同相機功能喺你部裝置入面處理，唔會上載
 
-- **Chinese/English UI** toggle, remembered on this device; **font size** small/medium/large
+- **Chinese/English UI** and **font size** small/medium/large are remembered on this device and shared with the other Dixonary GitHub mini apps
 - Each card opens that app directly — no more hunting through seven separate links
 - **Add to Home Screen** to use it like an app — one icon for all seven mini apps; the hub itself also opens offline
 - Photo and camera features run on your device; nothing is uploaded
