@@ -29,14 +29,18 @@ const APPS = [
   ["🛡️", "網站安全掃描器", "Website Security Scanner",
    "檢查網站 HTTPS、安全標頭同 cookies，俾分同改善建議。",
    "Check a site's HTTPS, security headers and cookies, with a score and fixes.",
-   "website-security-scanner"]
+   "website-security-scanner"],
+  ["📊", "全港即時生活儀表板", "Hong Kong Live Life Dashboard",
+   "40 個政府開放數據來源一版睇晒：天氣、空氣、交通、口岸、附近設施；部分數據經 15 分鐘快照更新，時間有標示。",
+   "40 government open-data sources on one page: weather, air, traffic, border crossings and nearby facilities; some data refreshes via 15-minute snapshots, with times labelled.",
+   "hk-live-dashboard"]
 ];
 
 const TEXT = {
   zh: {
     title: "Dixonary 香港小工具",
     docTitle: "Dixonary 香港小工具 · Hong Kong Mini Apps",
-    subtitle: "七個免費小工具，一條 link 齊晒。全部中英雙語，撳入去就用得。",
+    subtitle: "八個免費小工具，一條 link 齊晒。全部中英雙語，撳入去就用得。",
     footer: "相片同相機功能喺你部裝置入面處理，唔會上載。建議加到主畫面，當 app 咁用。",
     open: "開啟 ↗",
     fontLabel: "字體大小",
@@ -45,7 +49,7 @@ const TEXT = {
   en: {
     title: "Dixonary Hong Kong Mini Apps",
     docTitle: "Dixonary Hong Kong Mini Apps · 香港小工具",
-    subtitle: "Seven free mini apps behind one link. All bilingual — tap and go.",
+    subtitle: "Eight free mini apps behind one link. All bilingual — tap and go.",
     footer: "Photo and camera features run on your device; nothing is uploaded. Add to your home screen to use them like apps.",
     open: "Open ↗",
     fontLabel: "Font size",
