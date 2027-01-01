@@ -66,8 +66,10 @@ function remember(key, value) {
   try { localStorage.setItem(key, value); } catch (err) { /* session only */ }
 }
 
-let lang = stored("hub-lang", ["zh", "en"], "zh");
-let fontSize = stored("hub-fs", ["s", "m", "l"], "m");
+let lang = stored("dixonary-lang", ["zh", "en"], stored("hub-lang", ["zh", "en"], "zh"));
+let fontSize = stored("dixonary-font-size", ["s", "m", "l"], stored("hub-fs", ["s", "m", "l"], "m"));
+remember("dixonary-lang", lang);
+remember("dixonary-font-size", fontSize);
 
 const grid = document.getElementById("grid");
 
@@ -124,6 +126,7 @@ document.getElementById("langSeg").addEventListener("click", (event) => {
   const btn = event.target.closest("button[data-lang]");
   if (!btn) return;
   lang = btn.dataset.lang;
+  remember("dixonary-lang", lang);
   remember("hub-lang", lang);
   render();
 });
@@ -132,6 +135,7 @@ document.getElementById("fontSeg").addEventListener("click", (event) => {
   const btn = event.target.closest("button[data-fs]");
   if (!btn) return;
   fontSize = btn.dataset.fs;
+  remember("dixonary-font-size", fontSize);
   remember("hub-fs", fontSize);
   render();
 });
